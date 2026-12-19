@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readme-link-audit"
+version = "0.1.0"
+description = "Check local files, Markdown anchors, and optional web links in documentation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Muflih A" }]
+keywords = ["markdown", "readme", "link-checker", "documentation"]
+
+[project.scripts]
+readme-link-audit = "readme_link_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
