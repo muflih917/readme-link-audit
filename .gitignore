@@ -4,5 +4,7 @@ __pycache__/
 .venv/
 build/
 dist/
+.build/
+*.whl
 .pytest_cache/
 
